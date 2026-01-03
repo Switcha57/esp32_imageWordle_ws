@@ -1,0 +1,24 @@
+# ESP-IDF build folder
+/build/
+
+# Configuration
+/sdkconfig
+/sdkconfig.old
+/sdkconfig.ci
+/dependencies.lock
+
+# Managed components (can be re-downloaded)
+/managed_components/
+
+# Editor/IDE settings
+.vscode/
+.idea/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Certificates (Sensitive!)
+*.pem
+/main/certs/*.pem

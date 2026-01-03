@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Image Wordle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Image Wordle</h1>
+        <nav>
+            <a href="index.html">Play</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card">
+            <img id="game-image" src="" alt="Guess the word to clear the image">
+        </div>
+        <div class="card">
+            <div id="status" class="status"></div>
+            <p>Distance: <span id="distance-display">-</span></p>
+            <input type="text" id="guess-input" placeholder="Type your guess...">
+            <button id="submit-btn">GUESS</button>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

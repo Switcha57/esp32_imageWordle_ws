@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Admin Setup</h1>
+        <nav>
+            <a href="index.html">Play</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+    <main>
+        <div class="card">
+            <h2>Set Target Word</h2>
+            <input type="text" id="admin-word" placeholder="SECRETWORD">
+            <button id="set-word-btn">Set Word</button>
+        </div>
+        <div class="card">
+            <h2>Upload Image</h2>
+            <p>Max 250KB, BMP format recommended.</p>
+            <input type="file" id="admin-file">
+            <button id="upload-image-btn">Upload Image</button>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
